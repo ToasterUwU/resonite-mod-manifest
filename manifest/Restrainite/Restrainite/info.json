@@ -5,6 +5,15 @@
     "category": "Misc",
     "sourceLocation": "https://github.com/Restrainite/Restrainite",
     "versions": {
+        "4.0.1": {
+            "releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v4.0.1",
+            "artifacts": [
+                {
+                    "url": "https://github.com/Restrainite/Restrainite/releases/download/v4.0.1/Restrainite.dll",
+                    "sha256": "2d8c8a8e7425cca8a2e0cd8359e21d8dafaa8d789c27dec3a984fa924162a4d1"
+                }
+            ]
+        },
         "4.0.0": {
             "releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v4.0.0",
             "artifacts": [

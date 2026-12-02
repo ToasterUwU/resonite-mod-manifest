@@ -22,6 +22,44 @@
         "989onan"
     ],
     "versions": {
+        "0.0.7": {
+            "releaseUrl": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/tag/v0.0.7",
+            "artifacts": [
+                {
+                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.7/LICENSE",
+                    "sha256": "ca7d981c404cc540d88d13f814aefd5767dce2e414d1e36f157ea470d15ac066",
+                    "filename": "UnityPackageImporter.LICENSE",
+                    "installLocation": "/"
+                },
+                {
+                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.7/README.md",
+                    "sha256": "7a575ca5ebb3ff7c13ef9cf887210a0e731f639ce8df41f929555742778d95ee"
+                },
+                {
+                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.7/SHA256SUMS.txt",
+                    "sha256": "83ba1f307d6cad80cbe75962b0290071eb32ed61fafeee7001805c40f03b8346",
+                    "installLocation": "/rml_config"
+                },
+                {
+                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.7/THIRD_PARTY_NOTICES.md",
+                    "sha256": "6796918d239fc9d2ca1130ced4fd9a2d6d7e3e1ebfe29013e28a7eb407611b57",
+                    "filename": "UnityPackageImporter.THIRD_PARTY_NOTICES.md",
+                    "installLocation": "/"
+                },
+                {
+                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.7/UnityPackageImporter.dll",
+                    "sha256": "7f12375d73995d8a5a7bfa0925abe2ac809c2e1e91b7d6bf5cde7ac750c35a04",
+                    "filename": "UnityPackageImporter.dll",
+                    "installLocation": "/rml_mods"
+                },
+                {
+                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.7/YamlDotNet.dll",
+                    "sha256": "86f873f682c619a0c24e263dcdd15fe027104666641c92f503516671d61edda6",
+                    "filename": "YamlDotNet.dll",
+                    "installLocation": "/rml_libs"
+                }
+            ]
+        },
         "0.0.6": {
             "releaseUrl": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/tag/v0.0.6",
             "conflicts": {

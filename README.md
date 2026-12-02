@@ -25,24 +25,23 @@ This fork is bleeding edge unstable stuff. I dont check the mod updates, i dont 
 
 - [BoundedUIX](https://github.com/Banane9/ResoniteBoundedUIX) (by Banane9)  - 2.1.2 vs 1.0.0
 - [FixMirrorSteamVRIPDOffset](https://github.com/ErrorJan/ResoniteMod-FixMirrorSteamVRIPDOffset) (by ErrorJan)  - 2.0.1 vs 1.0.0
-- [AutoAcceptInvite](https://github.com/Restrainite/AutoAcceptInvite) (by Restrainite developers)  - 3.0.0 vs 2.0.4
-- [Restrainite](https://github.com/Restrainite/Restrainite) (by Restrainite developers)  - 4.0.0 vs 3.0.6
 - [DoublePrecision](https://github.com/AwesomeTornado/Resonite-DoublePrecision-RML) (by __Choco__)  - 2.0.0 vs 1.6.1
 - [Thundagun](https://github.com/Frozenreflex/Thundagun) (by Frozenreflex)  - 1.2.2 vs 1.2.1
 - [SessionCaptureBlocker](https://github.com/nalathethird/SessionCaptureBlocker) (by nalathethird)  - 1.1.0 vs 1.0.3
 - [bHapticsLib](https://github.com/nalathethird/bHapticsLib) (by nalathethird)  - 1.0.9 vs 1.0.8
-- [ResoniteScreenshotExtensions](https://github.com/hantabaru1014/ResoniteScreenshotExtensions) (by hantabaru1014)  - 2.3.0 vs 2.2.1
 - [VRCFTReceiver](https://github.com/hazre/VRCFTReceiver) (by hazre)  - 2.0.0 vs 1.0.4
-- [ReArmature](https://github.com/CatSharkShin/ReArmature) (by CatSharkShin)  - 2.1.6 vs 2.1.5
 
 
 ## Mods we are currently missing (will always be fixed ASAP)
 
-We currently have everything.
+- [ContextMenuCustomizer](https://forge.colintimbarndt.de/Colin/resonite-context-menu-customizer-mod) (by ColinTimBarndt)
+- [RefUnhacking](https://forge.colintimbarndt.de/Colin/resonite-ref-unhacking-mod) (by ColinTimBarndt)
+
 
 ## Mods we have an older version of (will also be fixed ASAP)
 
-We are currently up to date.
+- [JustLetItGo](https://forge.moldy.gift/Baplar/Resonite.JustLetItGo) (by Baplar)  - 1.5.0
+
 
 ## What is this?
 
