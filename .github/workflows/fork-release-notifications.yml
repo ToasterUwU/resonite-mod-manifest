@@ -1,0 +1,45 @@
+name: Fork Release Notifications
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'manifest.json'
+    branches:
+      - main
+
+jobs:
+  notify:
+    # A forced push is a history rewrite, not a release
+    if: github.repository == 'ToasterUwU/resonite-mod-manifest' && !github.event.forced
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - run: pip install -r requirements.txt
+
+      - name: Generate notification json
+        id: gen
+        env:
+          # Tip before this push, so a merge plus update commit is diffed as one
+          REF_BASE: ${{ github.event.before }}
+          REF_NEW: ${{ github.sha }}
+        run: python3 generate_notification.py
+
+      - name: Send notification to Discord
+        if: ${{ steps.gen.outputs.JSON != '' }}
+        env:
+          JSON: ${{ steps.gen.outputs.JSON }}
+          WEBHOOK: ${{ secrets.DISCORD_MOD_RELEASES_WEBHOOK_URL }}
+        run: |
+          curl --fail -H 'Content-Type: application/json' --data-raw "$JSON" "$WEBHOOK"

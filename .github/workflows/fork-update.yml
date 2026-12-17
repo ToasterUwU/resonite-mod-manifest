@@ -1,0 +1,93 @@
+name: Update Manifest
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Off the full hour, GitHub drops many scheduled runs at :00
+    - cron: '23 * * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'fork/**'
+      - '!fork/discovered/**'
+
+concurrency:
+  group: fork-main-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  update:
+    if: github.repository == 'ToasterUwU/resonite-mod-manifest'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GH_ACTION }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: |
+            requirements.txt
+            fork/requirements.txt
+
+      - run: pip install -r fork/requirements.txt
+
+      - name: Merge upstream
+        id: sync
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "<>"
+          git config merge.ours.driver true
+          git fetch --no-tags https://github.com/resonite-modding-group/resonite-mod-manifest.git main
+          if ! git merge --no-edit -m "Merge upstream" FETCH_HEAD; then
+            git merge --abort
+            echo "conflict=true" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
+
+      - name: Report merge conflict
+        if: failure() && steps.sync.outputs.conflict == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Upstream merge conflict"
+          open=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq 'length')
+          if [ "$open" = "0" ]; then
+            gh issue create --title "$title" --body "Merging upstream main failed in $RUN_URL. Merge it locally and push."
+          fi
+
+      - name: Find new versions
+        run: python -u -m fork.tools.update
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+
+      - name: Drop what upstream covers now
+        run: python -u -m fork.tools.prune
+
+      - name: Build manifest.json
+        run: python -u -m fork.tools.build --validate
+
+      - name: Render README.md
+        run: python -u -m fork.tools.readme
+
+      - name: Commit and push
+        run: |
+          git add -A fork manifest.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Update manifest"
+          fi
+          git push

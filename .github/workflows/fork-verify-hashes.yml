@@ -1,0 +1,63 @@
+name: Verify Hashes
+
+on:
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Check every version instead of the newest three per mod
+        type: boolean
+        default: false
+  schedule:
+    - cron: '41 3 * * *'
+
+concurrency:
+  group: fork-main-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    if: github.repository == 'ToasterUwU/resonite-mod-manifest'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GH_ACTION }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: |
+            requirements.txt
+            fork/requirements.txt
+
+      - run: pip install -r fork/requirements.txt
+
+      - name: Verify hashes
+        run: python -u -m fork.tools.verify ${{ inputs.all && '--all' || '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+
+      - name: Build manifest.json
+        run: python -u -m fork.tools.build --validate
+
+      - name: Render README.md
+        run: python -u -m fork.tools.readme
+
+      - name: Commit and push
+        run: |
+          git add -A fork manifest.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git config user.name "GitHub Actions"
+          git config user.email "<>"
+          git commit -m "Fix artifact hashes"
+          git push
