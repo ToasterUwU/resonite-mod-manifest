@@ -1,5 +1,130 @@
 {
     "objects": {
+        "Artbyo3": {
+            "author": {
+                "Artbyo3": {
+                    "icon": "https://github.com/Artbyo3.png",
+                    "url": "https://github.com/Artbyo3"
+                }
+            },
+            "entries": {
+                "Artbyo3.UnityPackageImporter": {
+                    "additionalAuthors": {
+                        "989onan": {},
+                        "Frozenreflex": {},
+                        "benaclejames": {},
+                        "delta": {},
+                        "dfgHiatus": {},
+                        "eia485": {}
+                    },
+                    "category": "Asset Importing",
+                    "description": "Experimental importer for Unity packages: reconstructs supported prefabs, scenes, avatars and materials in Resonite.",
+                    "name": "UnityPackageImporter",
+                    "platforms": [
+                        "windows"
+                    ],
+                    "sourceLocation": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter",
+                    "tags": [
+                        "unitypackage",
+                        "prefab",
+                        "avatar"
+                    ],
+                    "versions": {
+                        "0.0.5": {
+                            "artifacts": [
+                                {
+                                    "filename": "UnityPackageImporter.dll",
+                                    "installLocation": "/rml_mods",
+                                    "sha256": "6dd985169f01e7a6d2b6975b22c4ec763cf9f6300f1d656feb06ddcac28fd3a0",
+                                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.5/UnityPackageImporter.dll"
+                                },
+                                {
+                                    "filename": "YamlDotNet.dll",
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "86f873f682c619a0c24e263dcdd15fe027104666641c92f503516671d61edda6",
+                                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.5/YamlDotNet.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/tag/v0.0.5"
+                        },
+                        "0.0.6": {
+                            "artifacts": [
+                                {
+                                    "filename": "UnityPackageImporter.dll",
+                                    "installLocation": "/rml_mods",
+                                    "sha256": "44b63ec41b318f5a00c05ac033e9316b50d38d536f0ba32ce97f7bb924f5ca1f",
+                                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.6/UnityPackageImporter.dll"
+                                },
+                                {
+                                    "filename": "YamlDotNet.dll",
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "86f873f682c619a0c24e263dcdd15fe027104666641c92f503516671d61edda6",
+                                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.6/YamlDotNet.dll"
+                                }
+                            ],
+                            "conflicts": {
+                                "net.dfgHiatus.UnityPackageImporter": {
+                                    "version": "*"
+                                }
+                            },
+                            "releaseUrl": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/tag/v0.0.6"
+                        },
+                        "0.0.7": {
+                            "artifacts": [
+                                {
+                                    "filename": "UnityPackageImporter.dll",
+                                    "installLocation": "/rml_mods",
+                                    "sha256": "7f12375d73995d8a5a7bfa0925abe2ac809c2e1e91b7d6bf5cde7ac750c35a04",
+                                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.7/UnityPackageImporter.dll"
+                                },
+                                {
+                                    "filename": "YamlDotNet.dll",
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "86f873f682c619a0c24e263dcdd15fe027104666641c92f503516671d61edda6",
+                                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.7/YamlDotNet.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/tag/v0.0.7"
+                        },
+                        "0.0.8": {
+                            "artifacts": [
+                                {
+                                    "filename": "UnityPackageImporter.dll",
+                                    "installLocation": "/rml_mods",
+                                    "sha256": "ada1846a5c210c6b71d56b068ea3bab59606b7b816bfca23194ff3f67b8504de",
+                                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.8/UnityPackageImporter.dll"
+                                },
+                                {
+                                    "filename": "YamlDotNet.dll",
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "86f873f682c619a0c24e263dcdd15fe027104666641c92f503516671d61edda6",
+                                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.8/YamlDotNet.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/tag/v0.0.8"
+                        },
+                        "0.0.9": {
+                            "artifacts": [
+                                {
+                                    "filename": "UnityPackageImporter.dll",
+                                    "installLocation": "/rml_mods",
+                                    "sha256": "1db1551a4949f5db1a93e8f553c082c2a383b8606f8934630260fe671c009b32",
+                                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.9/UnityPackageImporter.dll"
+                                },
+                                {
+                                    "filename": "YamlDotNet.dll",
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "86f873f682c619a0c24e263dcdd15fe027104666641c92f503516671d61edda6",
+                                    "url": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/download/v0.0.9/YamlDotNet.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/Artbyo3/ResoniteUnityPackagesImporter/releases/tag/v0.0.9"
+                        }
+                    },
+                    "website": "https://artbyo3.github.io/ResoniteUnityPackagesImporter/"
+                }
+            }
+        },
         "Banane9": {
             "author": {
                 "Banane9": {
@@ -177,6 +302,329 @@
                 }
             }
         },
+        "IHaveAName2653": {
+            "author": {
+                "IHaveAName2653": {
+                    "url": "https://github.com/IHaveAName2653"
+                }
+            },
+            "entries": {
+                "com.IHaveAName2653.ProtoFluxContextualActions": {
+                    "category": "Protoflux",
+                    "description": "Add additional contextual actions to ProtoFlux",
+                    "name": "ProtoFluxContextualActions",
+                    "sourceLocation": "https://github.com/IHaveAName2653/ProtoFluxContextualActions",
+                    "versions": {
+                        "1.0.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "fe83226db44f7a20cdc4149d77d9c8c7fd98d7aa7ad3a28b76d277bee4598f09",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v1.0.0/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v1.0.0"
+                        },
+                        "1.0.1": {
+                            "artifacts": [
+                                {
+                                    "sha256": "35cbc4639e64f5dec6c268656a7147a3bbd17c5f9822a63d8dc6b2c53224a8f4",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v1.0.1/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v1.0.1"
+                        },
+                        "1.0.2": {
+                            "artifacts": [
+                                {
+                                    "sha256": "0bb9b242a8fb26eea42611115dd9b62f106d51039f3fa71af0b8ce1aabd0e785",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v1.0.2/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v1.0.2"
+                        },
+                        "2.0.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "e552a8f3efea2ccf72553bdf6411ec7527e9630b468c198ef537ac65d581086b",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.0/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.0"
+                        },
+                        "2.0.1": {
+                            "artifacts": [
+                                {
+                                    "sha256": "bc7b1f9bc4b37eb674b9733c2f0bfc2f3bc8c2042e7d596e88e6993e43df31ce",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.1/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.1"
+                        },
+                        "2.0.10": {
+                            "artifacts": [
+                                {
+                                    "sha256": "7ce10e25f4de81ab209dad49b20bfd70439bac3068e35ab52cee3073a3458081",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.10/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.10"
+                        },
+                        "2.0.11": {
+                            "artifacts": [
+                                {
+                                    "sha256": "ae39aa15b94a4afcdf4472fd85b5e682fdf33916b8385aafd58986a0c8318977",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.11/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.11"
+                        },
+                        "2.0.12": {
+                            "artifacts": [
+                                {
+                                    "sha256": "65c2c0f4ae692d7304c95ef1315f59922fcace8ed030ac3e04b8281480d6a7c7",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.12/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.12"
+                        },
+                        "2.0.13": {
+                            "artifacts": [
+                                {
+                                    "sha256": "a6ccd43528a29081b57d61467ccd73642dd793d335c72f3ace98ec893441bfb6",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.13/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.13"
+                        },
+                        "2.0.14": {
+                            "artifacts": [
+                                {
+                                    "sha256": "26b5b1fa85901699b75a8d29595784cee927e6d8f69788c01fd93f2b111cd27b",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.14/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.14"
+                        },
+                        "2.0.15": {
+                            "artifacts": [
+                                {
+                                    "sha256": "4f729d7fb3b98c6043de9ab80b09cb77e30a244e6b9460874525d2dfc33d7f57",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.15/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.15"
+                        },
+                        "2.0.16": {
+                            "artifacts": [
+                                {
+                                    "sha256": "16f04d9d93b1b629e983c9b2e3e4e71827dc930fa9b52fadb83b0d164d1c1988",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.16/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.16"
+                        },
+                        "2.0.17": {
+                            "artifacts": [
+                                {
+                                    "sha256": "56383b772f3d254574baa99701deefa3a57af9bc252b5b24f9bfccaac2a4655f",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.17/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.17"
+                        },
+                        "2.0.18": {
+                            "artifacts": [
+                                {
+                                    "sha256": "5f1b00fb5581668df072d2f0852b88a4d858fab07dffa6349b8d840ab7fc1342",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.18/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.18"
+                        },
+                        "2.0.19": {
+                            "artifacts": [
+                                {
+                                    "sha256": "12b4637b71afa5a546a77611365fb7ab94e6abd228c7c104aacdad395d5c9a83",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.19/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.19"
+                        },
+                        "2.0.2": {
+                            "artifacts": [
+                                {
+                                    "sha256": "234e4271cff4e520dca730bf41356808d368264c3454477c1d307a25218c7ac7",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.2/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.2"
+                        },
+                        "2.0.20": {
+                            "artifacts": [
+                                {
+                                    "sha256": "ed1b1fa247f3aa7f7dc36b8c0df2e02d5afe3e94ea38d20b3ed8818de59af43d",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.20/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.20"
+                        },
+                        "2.0.21": {
+                            "artifacts": [
+                                {
+                                    "sha256": "508cadcbc2d9391457733f4178b4018a9a76835e4a0b7adba4e9662d49e5384a",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.21/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.21"
+                        },
+                        "2.0.22": {
+                            "artifacts": [
+                                {
+                                    "sha256": "0b2b189b9b23336f4b4997cc533e5e78845d0cbb250f2a2185a80326ee44d345",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.22/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.22"
+                        },
+                        "2.0.23": {
+                            "artifacts": [
+                                {
+                                    "sha256": "ae2d0dfdc0810f9d3f88bf7dd17e67a032ce6e8eda83e11df57a1b4bbd4d0b47",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.23/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.23"
+                        },
+                        "2.0.24": {
+                            "artifacts": [
+                                {
+                                    "sha256": "d9d4e9d78f61cea5b6dc5569521a12afa85710eb47fe8cacd28a0ddb62b35c17",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.24/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.24"
+                        },
+                        "2.0.25": {
+                            "artifacts": [
+                                {
+                                    "sha256": "4e95b2656aae50d12a5b9dc302e60ff98b8619f55076a61f2e1fd1dab0bf57fb",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.25/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.25"
+                        },
+                        "2.0.26": {
+                            "artifacts": [
+                                {
+                                    "sha256": "f9dcdc274788206bb4b043f94e892fe83b6fd84b75cb6782491007b48f5007ff",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.26/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.26"
+                        },
+                        "2.0.27": {
+                            "artifacts": [
+                                {
+                                    "sha256": "86e814118ee4e90e09a0a017badb0e4a192c62ef2420cbec7b077ce361b3ed78",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.27/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.27"
+                        },
+                        "2.0.28": {
+                            "artifacts": [
+                                {
+                                    "sha256": "f6762808d553ae542235b5db27461010e79d972de4ca3f70fa3340ad039f55f4",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.28/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.28"
+                        },
+                        "2.0.29": {
+                            "artifacts": [
+                                {
+                                    "sha256": "9769b0b02d8c45fb1b2c65242ac868a6b0b61bf18ad893e35d016a0d9dc3e383",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.29/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.29"
+                        },
+                        "2.0.3": {
+                            "artifacts": [
+                                {
+                                    "sha256": "23d14c055635e54983d504bc580b05efce5f142426ae7568df5310a36cfbddc9",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.3/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.3"
+                        },
+                        "2.0.30": {
+                            "artifacts": [
+                                {
+                                    "sha256": "51c5560ac8110a569980a1b93f4b0f617e7a7886e6b4e89e83dfcb710911323a",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.30/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.30"
+                        },
+                        "2.0.5": {
+                            "artifacts": [
+                                {
+                                    "sha256": "34d766dae507aaa927ce1f4e39eef295d145bd1a27ec84736c5edbe671f88862",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.5/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.5"
+                        },
+                        "2.0.6": {
+                            "artifacts": [
+                                {
+                                    "sha256": "a2e8386100b19ad85a14d9a5d3fd21e70d528d03c08b2c6bace0394e505d662a",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.6/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.6"
+                        },
+                        "2.0.7": {
+                            "artifacts": [
+                                {
+                                    "sha256": "93892c5ef3ccbb37836cc33162c4480117a24f0c54983c408338aba539e4f4b6",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.7/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.7"
+                        },
+                        "2.0.8": {
+                            "artifacts": [
+                                {
+                                    "sha256": "749d814b346c5966da7b8008357ba67ca51533c06f60ec950736ee40dad3e164",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.8/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.8"
+                        },
+                        "2.0.9": {
+                            "artifacts": [
+                                {
+                                    "sha256": "c36103ff69eed082ed5813bb7636b3e6638bc946415e32de6862fc8de98b43f2",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.0.9/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.0.9"
+                        },
+                        "2.1.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "c47314726afcbb4f84ddf06db90892b775c22426545580c77a17b02752e8bc8b",
+                                    "url": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/download/v2.1.0/ProtoFluxContextualActions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/IHaveAName2653/ProtoFluxContextualActions/releases/tag/v2.1.0"
+                        }
+                    }
+                }
+            }
+        },
         "InfernoEye": {
             "author": {
                 "InfernoEye": {
@@ -237,6 +685,51 @@
                                 }
                             ],
                             "releaseUrl": "https://github.com/InfernoEye/TypePicker/releases/tag/2.0.5"
+                        }
+                    }
+                }
+            }
+        },
+        "LeCloutPanda": {
+            "author": {
+                "LeCloutPanda": {
+                    "url": "https://github.com/LeCloutPanda"
+                }
+            },
+            "entries": {
+                "LeCloutPanda.GifImporter": {
+                    "category": "Asset Importing",
+                    "description": "Allows for importing GIF files, by converting them.",
+                    "name": "Gif Importer",
+                    "sourceLocation": "https://github.com/LeCloutPanda/GifImporter",
+                    "versions": {
+                        "1.1.4": {
+                            "artifacts": [
+                                {
+                                    "sha256": "7eabe3f372a47147e6ec58bec4e13f3aafb20f3dffd6bbf39b18497dd2a7f080",
+                                    "url": "https://github.com/LeCloutPanda/GifImporter/releases/download/v1.1.4/GifImporter.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/GifImporter/releases/tag/v1.1.4"
+                        },
+                        "1.2.3": {
+                            "artifacts": [
+                                {
+                                    "sha256": "d5039672c5d14fb33e29950d3ef0f555551929000f9de0bc0caaf932cf934cfd",
+                                    "url": "https://github.com/LeCloutPanda/GifImporter/releases/download/v1.2.3/GifImporter.dll"
+                                },
+                                {
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "27ef3f04651914be319d3c75a890e985f7e77f9c340ad9bc7bb0b337a9730588",
+                                    "url": "https://github.com/LeCloutPanda/GifImporter/releases/download/v1.2.3/SixLabors.ImageSharp.dll"
+                                },
+                                {
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "e9dfe5d8692c7b03b6224795229a941d3b297a35f3455799e13b57af5f265308",
+                                    "url": "https://github.com/LeCloutPanda/GifImporter/releases/download/v1.2.3/SixLabors.ImageSharp.Drawing.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/GifImporter/releases/tag/v1.2.3"
                         }
                     }
                 }
@@ -889,7 +1382,11 @@
             "entries": {
                 "com.Dexy.CustomPlatformColors": {
                     "additionalAuthors": {
-                        "LeCloutPanda": {},
+                        "LeCloutPanda": {
+                            "LeCloutPanda": {
+                                "url": "https://github.com/LeCloutPanda"
+                            }
+                        },
                         "SectOLT": {},
                         "troyBORG": {}
                     },
@@ -1899,6 +2396,15 @@
                                 }
                             ],
                             "releaseUrl": "https://github.com/nalathethird/SessionCaptureBlocker/releases/tag/1.0.3"
+                        },
+                        "1.1.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "73d2b49dc66c3045a0197ecc78350dbe23603beedaaef1be4874f968787232d1",
+                                    "url": "https://github.com/nalathethird/SessionCaptureBlocker/releases/download/1.1.0/SessionCaptureBlocker.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/nalathethird/SessionCaptureBlocker/releases/tag/1.1.0"
                         }
                     }
                 },
@@ -1916,6 +2422,15 @@
                                 }
                             ],
                             "releaseUrl": "https://github.com/nalathethird/bHapticsLib/releases/tag/1.0.8"
+                        },
+                        "1.0.9": {
+                            "artifacts": [
+                                {
+                                    "sha256": "95887cbb19c769db03b9d48c973469dbf800b0cfd4841c8661882ed6eb6c1f54",
+                                    "url": "https://github.com/nalathethird/bHapticsLib/releases/download/1.0.9/bHapticsLib.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/nalathethird/bHapticsLib/releases/tag/1.0.9"
                         }
                     }
                 }
@@ -2601,6 +3116,28 @@
                         }
                     }
                 },
+                "com.zahndy.NoSRanipal": {
+                    "category": "Bug Workaround",
+                    "description": "Completely Disables Launching SRanipal",
+                    "name": "NoSRanipal",
+                    "sourceLocation": "https://github.com/zahndy/NoSRanipal",
+                    "tags": [
+                        "sranipal",
+                        "face",
+                        "tracking"
+                    ],
+                    "versions": {
+                        "1.0.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "5a70d884a002203dbb1d5f4a0906faca4f61ccee346af7cab84dff3a6f84392f",
+                                    "url": "https://github.com/zahndy/NoSRanipal/releases/download/1.0.0/NoSRanipal.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/zahndy/NoSRanipal/releases/tag/1.0.0"
+                        }
+                    }
+                },
                 "com.zahndy.RainbowLasers": {
                     "category": "Visual Tweaks",
                     "description": "Turns your lasers into a animated rainbow.",
@@ -2904,6 +3441,15 @@
                                 }
                             ],
                             "releaseUrl": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/tag/v2.3.0"
+                        },
+                        "2.4.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "5714fbfcd1cb6dffd91adef82bb082c29ad3ba0590309ff597d23acab4e8f8b1",
+                                    "url": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/download/v2.4.0/ResoniteScreenshotExtensions.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/tag/v2.4.0"
                         }
                     }
                 }
@@ -3106,6 +3652,187 @@
                                     "url": "https://github.com/hazre/VRCFTReceiver/releases/download/v1.0.4/VRCFTReceiver.dll"
                                 }
                             ]
+                        },
+                        "2.0.0-rc.3": {
+                            "artifacts": [
+                                {
+                                    "filename": "VRCFTReceiver.dll",
+                                    "sha256": "8117eea517d2e316302d04693039cc076b7eb23d87c7b706a6b0b7b8cc07051c",
+                                    "url": "https://github.com/hazre/VRCFTReceiver/releases/download/v2.0.0-rc.3/VRCFTReceiver.dll"
+                                },
+                                {
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "6fbea5a71994fe75cfd3aa34ec57a172fd9cbb5a873f1dfa2b398807f9db4cef",
+                                    "url": "https://github.com/hazre/VRCFTReceiver/releases/download/v2.0.0-rc.3/MeaMod.DNS.dll"
+                                },
+                                {
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "0a3f48a672fd4410bc7172364cb88191d2d739613b59ddc957cb853788df7b4c",
+                                    "url": "https://github.com/hazre/VRCFTReceiver/releases/download/v2.0.0-rc.3/vrc-oscquery-lib.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/hazre/VRCFTReceiver/releases/tag/v2.0.0-rc.3"
+                        }
+                    }
+                }
+            }
+        },
+        "dev.lecloutpanda": {
+            "author": {
+                "LeCloutPanda": {
+                    "icon": "https://github.com/LeCloutPanda.png",
+                    "url": "https://github.com/LeCloutPanda",
+                    "website": "https://pandashellhole.com/"
+                }
+            },
+            "entries": {
+                "dev.lecloutpanda.proxyvisuals": {
+                    "category": "Visual Tweaks",
+                    "description": "Customise how ValueProxy and ReferenceProxy visuals look",
+                    "name": "ProxyVisuals",
+                    "sourceLocation": "https://github.com/LeCloutPanda/ProxyVisuals",
+                    "tags": [
+                        "node",
+                        "flux"
+                    ],
+                    "versions": {
+                        "1.0.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "9d5c48d3dc6480ab69cc92dfa815533c10b16d066878238fd392950aae65b3fd",
+                                    "url": "https://github.com/LeCloutPanda/ProxyVisuals/releases/download/v1.0.0/ProxyVisuals.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/ProxyVisuals/releases/tag/v1.0.0"
+                        },
+                        "1.0.1": {
+                            "artifacts": [
+                                {
+                                    "sha256": "45421716603c8919bfad3ab69a761fa4f37212b1e47540a45700a78a48123f7e",
+                                    "url": "https://github.com/LeCloutPanda/ProxyVisuals/releases/download/v1.0.1/ProxyVisuals.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/ProxyVisuals/releases/tag/v1.0.1"
+                        },
+                        "1.0.2": {
+                            "artifacts": [
+                                {
+                                    "sha256": "ab8f586222717b7e56ccc41abec45720e4fad4356841bec4b36fef908477abde",
+                                    "url": "https://github.com/LeCloutPanda/ProxyVisuals/releases/download/v1.0.2/ProxyVisuals.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/ProxyVisuals/releases/tag/v1.0.2"
+                        }
+                    }
+                },
+                "dev.lecloutpanda.videoproxy": {
+                    "category": "Asset Importing",
+                    "description": "Allows importing YouTube videos at a higher resolution using a configurable proxy server, bypassing geo blocking",
+                    "name": "VideoProxy",
+                    "sourceLocation": "https://github.com/LeCloutPanda/VideoProxy",
+                    "tags": [
+                        "bypass",
+                        "unblock"
+                    ],
+                    "versions": {
+                        "0.0.1": {
+                            "artifacts": [
+                                {
+                                    "sha256": "948f498ca5c07433190717dfc9b19a26454d0dea621584a6165968a977b0902d",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v0.0.1/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v0.0.1"
+                        },
+                        "0.0.2": {
+                            "artifacts": [
+                                {
+                                    "sha256": "ed4e31eb036c918512e924058c28073d2641bf322056943b765e2cfe1e82f429",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v0.0.2/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v0.0.2"
+                        },
+                        "1.0.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "55627680b47e03f6e922667c4fd50b4e73f73b2da39c659337c3502a01603d65",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.0.0/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.0.0"
+                        },
+                        "1.1.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "3b6fe93f14392cf09aea6ccd427eb80c1b9ecbd452cd386f164b71cc8eba1a53",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.1.0/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.1.0"
+                        },
+                        "1.1.1": {
+                            "artifacts": [
+                                {
+                                    "sha256": "0b613663d0de91c419462ef1b2ab54eb74de75892c3ef4392c0869aeb125180d",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.1.1/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.1.1"
+                        },
+                        "1.1.2": {
+                            "artifacts": [
+                                {
+                                    "sha256": "b41a9090fe1667628de4c28c5cc235f1c7e7a230fd931d9aada6e2a19f6a18e5",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.1.2/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.1.2"
+                        },
+                        "1.1.3": {
+                            "artifacts": [
+                                {
+                                    "sha256": "57a223c36fd7d9cfacedfa1145df8a56cd36648ab5226d533a826776ad63ec77",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.1.3/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.1.3"
+                        },
+                        "1.1.4": {
+                            "artifacts": [
+                                {
+                                    "sha256": "1f44391e320b58c55ae505407c2edde67b232441e59b601a20d8812101d9b98b",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.1.4/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.1.4"
+                        },
+                        "1.2.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "7d60e889c29c0f816688b4d9d98b4c8189b141cba2de46ba2d6ca1e7fefd0737",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.2.0/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.2.0"
+                        },
+                        "1.3.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "1fffed87a5d887f0338590af0d1d3983eff8eb5473816b6da9603136c242aa04",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.3.0/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.3.0"
+                        },
+                        "1.4.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "96e5bc3aa8a0f1bf7744db2eecabe08669c2eddac5a94335973aa075c20a5ad3",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.4.0/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.4.0"
                         }
                     }
                 }
@@ -3454,7 +4181,7 @@
                         "1.4.0": {
                             "artifacts": [
                                 {
-                                    "sha256": "662e1e927da86853314ac9f888dad61d69f2e35f11bf2e4fa1d10103f7956a78",
+                                    "sha256": "83e3dabe3585c50799659f5f1b97328c789ceb43c588b5b6bdcef1d134979e15",
                                     "url": "https://forge.chapril.org/Baplar/Resonite.JustLetItGo/releases/download/1.4.0/JustLetItGo.dll"
                                 }
                             ],
@@ -3665,6 +4392,60 @@
                                 }
                             ],
                             "releaseUrl": "https://forge.awawi.nexus/Talii/VRCEyetrackingResonite/releases/tag/1.0.1"
+                        }
+                    }
+                }
+            }
+        },
+        "ginjake": {
+            "author": {
+                "ginjake": {
+                    "icon": "https://github.com/ginjake.png",
+                    "url": "https://github.com/ginjake"
+                }
+            },
+            "entries": {
+                "ginjake.OperatorLikeNeos": {
+                    "category": "Protoflux",
+                    "description": "Mod that makes Flux Operator names look more like Neos-style.",
+                    "name": "OperatorLikeNeos",
+                    "sourceLocation": "https://github.com/ginjake/ResoniteOperatorLikeNeos",
+                    "versions": {
+                        "1.0.1": {
+                            "artifacts": [
+                                {
+                                    "sha256": "db4259184dfc1b2c8cb79d40edade7abba3081c341de537178cd0be10584f836",
+                                    "url": "https://github.com/ginjake/ResoniteOperatorLikeNeos/releases/download/v1.0.1/ProtoFluxNodeDisplayMod.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/ginjake/ResoniteOperatorLikeNeos/releases/tag/v1.0.1"
+                        },
+                        "1.1.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "fe5ea5ca715c862e0e447a5599603692042ba056b0fd246f2af593fafc0f3523",
+                                    "url": "https://github.com/ginjake/ResoniteOperatorLikeNeos/releases/download/v1.1.0/ProtoFluxNodeDisplayMod.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/ginjake/ResoniteOperatorLikeNeos/releases/tag/v1.1.0"
+                        },
+                        "1.2.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "c6403ca170419a5b38f346476db2955c4d30f25f0efd8470b38f16c5d124a84a",
+                                    "url": "https://github.com/ginjake/ResoniteOperatorLikeNeos/releases/download/v1.2.0/ProtoFluxNodeDisplayMod.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/ginjake/ResoniteOperatorLikeNeos/releases/tag/v1.2.0"
+                        },
+                        "1.3.1": {
+                            "artifacts": [
+                                {
+                                    "sha256": "48b48c8c0618dcb9000e0a2a1e90e70f65d9708047167fe56cfbcf5a9712d45d",
+                                    "url": "https://github.com/ginjake/ResoniteOperatorLikeNeos/releases/download/v1.3.1/ProtoFluxNodeDisplayMod.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/ginjake/ResoniteOperatorLikeNeos/releases/tag/v1.3.1"
                         }
                     }
                 }
@@ -5878,7 +6659,11 @@
                 },
                 "net.NepuShiro.SessionTabOverhaul": {
                     "additionalAuthors": {
-                        "noblereign": {}
+                        "noblereign": {
+                            "noblereign": {
+                                "url": "https://github.com/noblereign"
+                            }
+                        }
                     },
                     "category": "Dashboard",
                     "description": "Improves the session tab of the dash, most notably the users list. Adds a Bring button.",
@@ -6866,7 +7651,7 @@
                         "2.0.0": {
                             "artifacts": [
                                 {
-                                    "sha256": "b37fb3a29c75907f1dc412908395e74cf35e90ad58657e81a59479aba4fa0c22",
+                                    "sha256": "c6903a9244b9ff51c9107664ef77f70d6b4e7b074bdefe64878e23259a604917",
                                     "url": "https://github.com/dfgHiatus/ResonitePimaxEyeTracking/releases/download/v2.0.0/PimaxEyeTracking-Resonite.dll"
                                 },
                                 {
@@ -7776,6 +8561,26 @@
                                 }
                             ],
                             "releaseUrl": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/tag/1.1.3"
+                        },
+                        "2.0.0-pre.1": {
+                            "artifacts": [
+                                {
+                                    "filename": "HeadlessUserCulling.dll",
+                                    "sha256": "6fe5506f116d2d5d96b7fbe70bd7a27b20632203e8f2f3fbbb84410469d3b8d3",
+                                    "url": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/download/2.0.0-pre1/HeadlessUserCulling.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/tag/2.0.0-pre1"
+                        },
+                        "2.0.0-pre.2": {
+                            "artifacts": [
+                                {
+                                    "filename": "HeadlessUserCulling.dll",
+                                    "sha256": "17c36dafa0a391fb5ffc2d05c8329e929577f4ff9b33d13d28722f438cc3d9a3",
+                                    "url": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/download/2.0.0-pre2/HeadlessUserCulling.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/tag/2.0.0-pre2"
                         }
                     }
                 },
@@ -8691,6 +9496,59 @@
                                 }
                             ],
                             "releaseUrl": "https://github.com/badhaloninja/ShowObjectRootSlotNameInSubtitleOnInspectorsForSelectedSlotMod/releases/tag/v1.0.0"
+                        }
+                    }
+                }
+            }
+        },
+        "noblereign": {
+            "author": {
+                "noblereign": {
+                    "url": "https://github.com/noblereign"
+                }
+            },
+            "entries": {
+                "noblereign.InventoryHelper": {
+                    "category": "Dashboard",
+                    "description": "Adds inventory search and management features",
+                    "name": "InventoryHelper",
+                    "sourceLocation": "https://github.com/noblereign/InventoryHelper",
+                    "versions": {
+                        "3.0.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "06d9352143b23be2bc36812ba2917ad9f63d57c1595fc4da3cc646b043de9cad",
+                                    "url": "https://github.com/noblereign/InventoryHelper/releases/download/3.0.0/InventoryHelper.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/noblereign/InventoryHelper/releases/tag/3.0.0"
+                        },
+                        "4.0.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "477f3f58b05f68d61177fca7a0048615025cda75076c3d989599c91148691626",
+                                    "url": "https://github.com/noblereign/InventoryHelper/releases/download/4.0.0/InventoryHelper.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/noblereign/InventoryHelper/releases/tag/4.0.0"
+                        },
+                        "4.0.1-preview": {
+                            "artifacts": [
+                                {
+                                    "sha256": "adc5816c5c80e2f29f2add83226284154b68454142191ca9112773c9c15c03bf",
+                                    "url": "https://github.com/noblereign/InventoryHelper/releases/download/4.0.1-preview/InventoryHelper.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/noblereign/InventoryHelper/releases/tag/4.0.1-preview"
+                        },
+                        "4.0.2-preview": {
+                            "artifacts": [
+                                {
+                                    "sha256": "af99c796b76472ad40a75a5b293bcd74f339b849e2b4de6e0965d02bfcafd4a1",
+                                    "url": "https://github.com/noblereign/InventoryHelper/releases/download/4.0.2-preview/InventoryHelper.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/noblereign/InventoryHelper/releases/tag/4.0.2-preview"
                         }
                     }
                 }
