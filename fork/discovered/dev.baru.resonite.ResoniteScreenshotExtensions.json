@@ -1,0 +1,14 @@
+{
+	"id": "dev.baru.resonite.ResoniteScreenshotExtensions",
+	"versions": {
+		"2.4.0": {
+			"releaseUrl": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/tag/v2.4.0",
+			"artifacts": [
+				{
+					"url": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/download/v2.4.0/ResoniteScreenshotExtensions.dll",
+					"sha256": "5714fbfcd1cb6dffd91adef82bb082c29ad3ba0590309ff597d23acab4e8f8b1"
+				}
+			]
+		}
+	}
+}

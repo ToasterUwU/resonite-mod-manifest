@@ -1,0 +1,25 @@
+{
+	"id": "dev.hazre.VRCFTReceiver",
+	"versions": {
+		"2.0.0-rc.3": {
+			"releaseUrl": "https://github.com/hazre/VRCFTReceiver/releases/tag/v2.0.0-rc.3",
+			"artifacts": [
+				{
+					"url": "https://github.com/hazre/VRCFTReceiver/releases/download/v2.0.0-rc.3/VRCFTReceiver.dll",
+					"sha256": "8117eea517d2e316302d04693039cc076b7eb23d87c7b706a6b0b7b8cc07051c",
+					"filename": "VRCFTReceiver.dll"
+				},
+				{
+					"url": "https://github.com/hazre/VRCFTReceiver/releases/download/v2.0.0-rc.3/MeaMod.DNS.dll",
+					"sha256": "6fbea5a71994fe75cfd3aa34ec57a172fd9cbb5a873f1dfa2b398807f9db4cef",
+					"installLocation": "/rml_libs"
+				},
+				{
+					"url": "https://github.com/hazre/VRCFTReceiver/releases/download/v2.0.0-rc.3/vrc-oscquery-lib.dll",
+					"sha256": "0a3f48a672fd4410bc7172364cb88191d2d739613b59ddc957cb853788df7b4c",
+					"installLocation": "/rml_libs"
+				}
+			]
+		}
+	}
+}

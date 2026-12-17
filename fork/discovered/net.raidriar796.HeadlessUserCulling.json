@@ -1,0 +1,25 @@
+{
+	"id": "net.raidriar796.HeadlessUserCulling",
+	"versions": {
+		"2.0.0-pre.2": {
+			"releaseUrl": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/tag/2.0.0-pre2",
+			"artifacts": [
+				{
+					"url": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/download/2.0.0-pre2/HeadlessUserCulling.dll",
+					"sha256": "17c36dafa0a391fb5ffc2d05c8329e929577f4ff9b33d13d28722f438cc3d9a3",
+					"filename": "HeadlessUserCulling.dll"
+				}
+			]
+		},
+		"2.0.0-pre.1": {
+			"releaseUrl": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/tag/2.0.0-pre1",
+			"artifacts": [
+				{
+					"url": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/download/2.0.0-pre1/HeadlessUserCulling.dll",
+					"sha256": "6fe5506f116d2d5d96b7fbe70bd7a27b20632203e8f2f3fbbb84410469d3b8d3",
+					"filename": "HeadlessUserCulling.dll"
+				}
+			]
+		}
+	}
+}

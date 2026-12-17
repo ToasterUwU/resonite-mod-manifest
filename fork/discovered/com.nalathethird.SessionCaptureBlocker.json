@@ -1,0 +1,14 @@
+{
+	"id": "com.nalathethird.SessionCaptureBlocker",
+	"versions": {
+		"1.1.0": {
+			"releaseUrl": "https://github.com/nalathethird/SessionCaptureBlocker/releases/tag/1.1.0",
+			"artifacts": [
+				{
+					"url": "https://github.com/nalathethird/SessionCaptureBlocker/releases/download/1.1.0/SessionCaptureBlocker.dll",
+					"sha256": "73d2b49dc66c3045a0197ecc78350dbe23603beedaaef1be4874f968787232d1"
+				}
+			]
+		}
+	}
+}
