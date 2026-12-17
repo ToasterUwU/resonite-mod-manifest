@@ -1,0 +1,37 @@
+# Updater settings, read by fork/tools.
+
+# Release API per host; unknown hosts are probed for Forgejo/Gitea.
+[hosts]
+"codeberg.org" = "forgejo"
+"forge.colintimbarndt.de" = "forgejo"
+"forge.moldy.gift" = "forgejo"
+"forge.awawi.nexus" = "forgejo"
+"git.unix.dog" = "forgejo"
+"cyro.blue" = "forgejo"
+"git.tobsstuff.com" = "gitlab"
+
+# Per-mod rules, keyed by mod id:
+#   ignore = true            never look for updates
+#   updateDeprecated = true  keep updating although flagged deprecated
+#   releasesFrom = "<url>"   repo to read releases from instead of sourceLocation
+#   tagPrefix = "<text>"     only tags starting with this, prefix stripped before parsing
+#   skipPrereleases = true   never add pre-release versions
+#   include = ["<regex>"]    always list matching assets
+#   exclude = ["<regex>"]    never list matching assets
+
+[mods."net.eia485.GetItemLink"]
+ignore = true
+
+# Upstream lists Harmony with the dll shipped in RML releases.
+[mods."net.pardeike.harmony"]
+ignore = true
+
+# Upstream lists these with dlls from HeadlessTweaks releases, Discord.Net releases have none.
+[mods."dev.discordnet.Core"]
+ignore = true
+
+[mods."dev.discordnet.Rest"]
+ignore = true
+
+[mods."dev.discordnet.Webhook"]
+ignore = true
