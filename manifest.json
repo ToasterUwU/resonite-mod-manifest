@@ -3851,6 +3851,15 @@
                                 }
                             ],
                             "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.6.0"
+                        },
+                        "1.6.1": {
+                            "artifacts": [
+                                {
+                                    "sha256": "e6a200a484a8f9e2cd37190cf0eecc7d1b5df86ddf61ddb445b2c96b28f9dd33",
+                                    "url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.6.1/VideoProxy.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.6.1"
                         }
                     }
                 }
