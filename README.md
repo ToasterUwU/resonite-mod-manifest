@@ -33,7 +33,6 @@ Whenever the official manifest has a version too, its entry is used.
 ## Mods with newer versions than the official manifest
 
 - [bHapticsLib](https://github.com/nalathethird/bHapticsLib) (by nalathethird) - 1.0.9 (upstream: 1.0.8)
-- [FastSync](https://codeberg.org/Raidriar/FastSync) (by Raidriar) - 1.1.1 (upstream: 1.1.0)
 - [HeadlessUserCulling](https://codeberg.org/Raidriar/HeadlessUserCulling) (by Raidriar) - 2.0.0-pre.2 (upstream: 1.1.3)
 - [ResoniteScreenshotExtensions](https://github.com/hantabaru1014/ResoniteScreenshotExtensions) (by hantabaru1014) - 2.4.0 (upstream: 2.3.0)
 - [SessionCaptureBlocker](https://github.com/nalathethird/SessionCaptureBlocker) (by nalathethird) - 1.1.0 (upstream: 1.0.3)
