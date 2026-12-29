@@ -8635,6 +8635,16 @@
                                 }
                             ],
                             "releaseUrl": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/tag/2.0.0-pre2"
+                        },
+                        "2.0.0-pre.3": {
+                            "artifacts": [
+                                {
+                                    "filename": "HeadlessUserCulling.dll",
+                                    "sha256": "664a44429aad971fc09ce71d8fcdf572e14309b77183e26649ad09c0e211b729",
+                                    "url": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/download/2.0.0-pre3/HeadlessUserCulling.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://codeberg.org/Raidriar/HeadlessUserCulling/releases/tag/2.0.0-pre3"
                         }
                     }
                 },
