@@ -1,0 +1,39 @@
+{
+	"id": "com.Dexy.ProtoFluxOverhaul",
+	"versions": {
+		"1.6.0": {
+			"releaseUrl": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/tag/1.6.0",
+			"artifacts": [
+				{
+					"url": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/download/1.6.0/ProtoFluxOverhaul.dll",
+					"sha256": "02e959372d43ef13d76627ddeb5a307991679a8499da1e71384c5613f1560f0a"
+				},
+				{
+					"url": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/download/1.6.0/ProtoFluxOverhaul_ImpulseVisualizer.dll",
+					"sha256": "fb7e5b3c0b1606121a85b305ba5f8fa64c2c7b94145ac7b5e1f562db6b1771d2",
+					"installLocation": "/rml_libs"
+				},
+				{
+					"url": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/download/1.6.0/ProtoFluxOverhaul_Nodes.dll",
+					"sha256": "525748d01197459b38436c0a5e27a74279c92297d6ba23f9c29a80cbd1c92ed7",
+					"installLocation": "/rml_libs"
+				},
+				{
+					"url": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/download/1.6.0/ProtoFluxOverhaul_Particles.dll",
+					"sha256": "bc4f0848d8e0173714dc105fa87ab1400a134d2916463c84c7fa5926e2d42238",
+					"installLocation": "/rml_libs"
+				},
+				{
+					"url": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/download/1.6.0/ProtoFluxOverhaul_Sounds.dll",
+					"sha256": "b1393a445707e3009f825a6d5414d1c49b76bd9c6fe8227a9ea9237ca44de7b8",
+					"installLocation": "/rml_libs"
+				},
+				{
+					"url": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/download/1.6.0/ProtoFluxOverhaul_Wires.dll",
+					"sha256": "b0401029a7289601f1c9bea3b221cc6a10707449ebb977d0b7ec888a02acda2a",
+					"installLocation": "/rml_libs"
+				}
+			]
+		}
+	}
+}
