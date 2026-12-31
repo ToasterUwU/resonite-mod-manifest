@@ -15,7 +15,7 @@ Everything from the [official manifest](https://github.com/resonite-modding-grou
 
 - adds new releases of every listed mod as soon as they are published (GitHub, Codeberg/Forgejo/Gitea and GitLab)
 - lists some mods the official manifest doesn't have
-- corrects hashes of files that were re-uploaded after they were listed (currently 2)
+- corrects hashes of files that were re-uploaded after they were listed (currently 5)
 
 Whenever the official manifest has a version too, its entry is used.
 

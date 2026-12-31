@@ -4809,7 +4809,7 @@
                             "artifacts": [
                                 {
                                     "filename": "HeadlessPrometheusExporter.dll",
-                                    "sha256": "bb12615a2e2d7e4d6084d3597d8faf3f3baa40191fc78f98e745f28bcb8c9c58",
+                                    "sha256": "861e3b84abd646f9abea639c1c42193270ee65adad2bb39d2e0582701d2a695b",
                                     "url": "https://g.j4.lc/general-stuff/resonite/headless-prometheus-exporter/-/releases/1.2.2/downloads/HeadlessPrometheusExporter.dll"
                                 }
                             ],
@@ -4819,7 +4819,7 @@
                             "artifacts": [
                                 {
                                     "filename": "HeadlessPrometheusExporter.dll",
-                                    "sha256": "32d0a4c3bf1ff0069e0edd3df454a4b685df9ae94a4cad8de1d7a386308bd4b0",
+                                    "sha256": "c7cb300a566a7c0d70c575d1d314f87c56deddc17840c85e85a17166a4a42e62",
                                     "url": "https://g.j4.lc/general-stuff/resonite/headless-prometheus-exporter/-/releases/1.2.3/downloads/HeadlessPrometheusExporter.dll"
                                 }
                             ],
@@ -4828,7 +4828,7 @@
                         "1.2.4": {
                             "artifacts": [
                                 {
-                                    "sha256": "34004c1c33bebdcec87e92efb92ce97b5cd106b4443fce47da019a07a3d152e1",
+                                    "sha256": "cc896319a81c449fd202830ab55b756c54220fd32eeb427cfefae371ae020d75",
                                     "url": "https://g.j4.lc/general-stuff/resonite/headless-prometheus-exporter/-/releases/1.2.4/downloads/HeadlessPrometheusExporter.dll"
                                 }
                             ],

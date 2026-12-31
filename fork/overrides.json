@@ -1,6 +1,9 @@
 {
 	"hashes": {
 		"https://forge.chapril.org/Baplar/Resonite.JustLetItGo/releases/download/1.4.0/JustLetItGo.dll": "0bc3481006e9e0760bd0a021373b58aee630720e58ea7a77668679a1ebe3fe2f",
+		"https://g.j4.lc/general-stuff/resonite/headless-prometheus-exporter/-/releases/1.2.2/downloads/HeadlessPrometheusExporter.dll": "861e3b84abd646f9abea639c1c42193270ee65adad2bb39d2e0582701d2a695b",
+		"https://g.j4.lc/general-stuff/resonite/headless-prometheus-exporter/-/releases/1.2.3/downloads/HeadlessPrometheusExporter.dll": "c7cb300a566a7c0d70c575d1d314f87c56deddc17840c85e85a17166a4a42e62",
+		"https://g.j4.lc/general-stuff/resonite/headless-prometheus-exporter/-/releases/1.2.4/downloads/HeadlessPrometheusExporter.dll": "cc896319a81c449fd202830ab55b756c54220fd32eeb427cfefae371ae020d75",
 		"https://github.com/dfgHiatus/ResonitePimaxEyeTracking/releases/download/v2.0.0/PimaxEyeTracking-Resonite.dll": "c6903a9244b9ff51c9107664ef77f70d6b4e7b074bdefe64878e23259a604917"
 	}
 }
